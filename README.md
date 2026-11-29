@@ -19,8 +19,9 @@ Open to Data Analyst / Business Analyst / Product Analyst internships (Summer 20
 
 ## Experience
 
-**STRUX Digital** (1.5+ years) — Operations Manager & Brand Strategist. Built Power BI and Google Analytics dashboards tracking 15+ KPIs; ran the A/B tests and cadence analysis behind audience growth from 20K to 100K and a 367% revenue increase; redesigned team workflows, cutting production cycle time 47%.
+**STRUX Digital** (1.5+ years) — Operations Manager & Media Marketing Analyst. Built Power BI and Google Analytics dashboards tracking 15+ KPIs; ran the A/B tests and cadence analysis behind audience growth from 20K to 100K and a 367% revenue increase; redesigned team workflows, cutting production cycle time 47%.
 
 ## Stack
 
 SQL · Python (pandas, NumPy, LightGBM) · Power BI · Tableau · Excel · DuckDB · Streamlit · Git/GitHub
+
